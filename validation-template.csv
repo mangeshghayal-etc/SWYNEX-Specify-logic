@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"output = 1 (for reset=0, enable=1, input_a=1, input_b=1)",output = 1,pass,verified by boolean rule 
+T02,Missing or empty input,"reset=0, enable=1, input_a=1, input_b=[blank]",Invalid ,pass,blank input detected with a blank input_b
+T03,Constraint violation,"reset=0, enable=1, input_a=2, input_b=1",Invalid ( due to non binary ,pass,vialotes single bit binary constraint with input_a = 2
